@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23T16:39:21.223Z",
-  "updated_at_formatted": "lunedì 23 novembre 2026 alle ore 17:39",
+  "updated_at": "2026-11-24T16:35:26.192Z",
+  "updated_at_formatted": "martedì 24 novembre 2026 alle ore 17:35",
   "championship": "Divisione Regionale 3",
   "girone": "Girone TV Ovest",
   "comitato": "Treviso (PTV)",
@@ -41,6 +41,21 @@
     },
     {
       "pos": 3,
+      "team": "POL. S.GIORGIO Quinto Tv",
+      "full_name": "POL. S.GIORGIO A.S.DIL.",
+      "city": "QUINTO DI TREVISO",
+      "fip_code": "024316",
+      "points": 6,
+      "played": 4,
+      "won": 3,
+      "lost": 1,
+      "scored": 252,
+      "conceded": 249,
+      "diff": 3,
+      "penalties": 0
+    },
+    {
+      "pos": 4,
       "team": "MASUTTI-Vittorio V.to",
       "full_name": "A.D. PALL. VITTORIO VENETO",
       "city": "VITTORIO VENETO",
@@ -55,22 +70,22 @@
       "penalties": 0
     },
     {
-      "pos": 4,
+      "pos": 5,
       "team": "POL. SALGAREDA",
       "full_name": "POLISPORTIVA SALGAREDA",
       "city": "SALGAREDA",
       "fip_code": "055014",
       "points": 4,
-      "played": 3,
+      "played": 4,
       "won": 2,
-      "lost": 1,
-      "scored": 195,
-      "conceded": 184,
-      "diff": 11,
+      "lost": 2,
+      "scored": 246,
+      "conceded": 251,
+      "diff": -5,
       "penalties": 0
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "ALBAREDO INSIEME",
       "full_name": "ASD ALBAREDO INSIEME",
       "city": "VEDELAGO",
@@ -85,7 +100,7 @@
       "penalties": 0
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "PALL. ORMELLE",
       "full_name": "A.S.D. PALL. ORMELLE",
       "city": "ORMELLE",
@@ -97,21 +112,6 @@
       "scored": 236,
       "conceded": 248,
       "diff": -12,
-      "penalties": 0
-    },
-    {
-      "pos": 7,
-      "team": "POL. S.GIORGIO Quinto Tv",
-      "full_name": "POL. S.GIORGIO A.S.DIL.",
-      "city": "QUINTO DI TREVISO",
-      "fip_code": "024316",
-      "points": 4,
-      "played": 3,
-      "won": 2,
-      "lost": 1,
-      "scored": 185,
-      "conceded": 198,
-      "diff": -13,
       "penalties": 0
     },
     {
